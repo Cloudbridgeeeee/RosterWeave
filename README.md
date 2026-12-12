@@ -7,10 +7,10 @@ AI roster review software that compares draft shift rosters with site requiremen
 Marketing website and interactive product demonstration for RosterWeave.
 
 - Industry: HR, Workforce Management, Shift Operations
-- Founder: Ngozi Ibe (Founder & CEO)
+- Founder: Obinna Nwosu (Founder & CEO)
 - Co-founder: Rotimi Ogundipe (Co-founder & CTO)
 
-- Contact: ngozi@rosterweave.space
+- Contact: obinna@rosterweave.space
 - Business model: Per-site subscriptions
 
 ## Stack

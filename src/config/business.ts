@@ -4,7 +4,7 @@ export const business: Business = {
   slug: 'rosterweave',
   name: 'RosterWeave',
   domain: 'rosterweave.space',
-  email: 'ngozi@rosterweave.space',
+  email: 'obinna@rosterweave.space',
   tagline: 'Find coverage gaps before the roster goes out.',
   industries: ['HR', 'Workforce Management', 'Shift Operations'],
   description:
@@ -45,10 +45,10 @@ export const business: Business = {
   },
   founders: [
     {
-      name: 'Ngozi Ibe',
+      name: 'Obinna Nwosu',
       role: 'Founder & CEO',
       location: 'Lagos',
-      bio: 'Ngozi spent years running multi-site staffing operations for facilities and hospitality clients, rebuilding rosters late on Sunday nights after a supervisor\'s note changed the requirements. Ngozi founded RosterWeave so coordinators can see every coverage gap, and the reason for it, before a roster reaches workers.',
+      bio: 'Obinna spent years running multi-site staffing operations for facilities and hospitality clients, rebuilding rosters late on Sunday nights after a supervisor\'s note changed the requirements. Obinna founded RosterWeave so coordinators can see every coverage gap, and the reason for it, before a roster reaches workers.',
       focus: ['Staffing operations', 'Customer partnerships', 'Product direction'],
       quote: 'A roster is a promise to a site and to every worker on it. Both deserve a check before it goes out.',
     },
@@ -168,7 +168,7 @@ export const business: Business = {
     heading: 'Built by people who have rebuilt rosters at midnight.',
     paragraphs: [
       'RosterWeave helps staffing coordinators check draft rosters against site requirements before they are published. AI reads supervisor notes; scheduling rules check coverage and suggest swaps that respect what workers have confirmed.',
-      'Ngozi Ibe ran multi-site staffing operations and saw how often gaps were found only when a shift started. Rotimi Ogundipe builds the note interpretation and constraint checks on AWS, so every suggestion can be traced to a rule and a coordinator\'s decision.',
+      'Obinna Nwosu ran multi-site staffing operations and saw how often gaps were found only when a shift started. Rotimi Ogundipe builds the note interpretation and constraint checks on AWS, so every suggestion can be traced to a rule and a coordinator\'s decision.',
     ],
     principles: [
       { title: 'Check before publishing', body: 'The cheapest gap to fix is the one found in the draft.' },
