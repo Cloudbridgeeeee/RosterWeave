@@ -1,0 +1,16 @@
+{
+  "name": "RosterWeave",
+  "short_name": "RosterWeave",
+  "description": "AI roster review software that compares draft shift rosters with site requirements, interprets supervisor notes and suggests swaps that respect confirmed availability and role constraints, so staffing coordinators catch coverage gaps before publishing.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c0a1d",
+  "theme_color": "#0c0a1d",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
