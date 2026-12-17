@@ -4,8 +4,8 @@
   "description": "AI roster review software that compares draft shift rosters with site requirements, interprets supervisor notes and suggests swaps that respect confirmed availability and role constraints, so staffing coordinators catch coverage gaps before publishing.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0c0a1d",
-  "theme_color": "#0c0a1d",
+  "background_color": "#f6f3f2",
+  "theme_color": "#f6f3f2",
   "icons": [
     {
       "src": "/favicon.svg",
