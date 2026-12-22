@@ -1,6 +1,6 @@
-# RosterWeave — proposed AWS architecture
+# RosterWeave: proposed AWS architecture
 
-RosterWeave is designed on AWS to import structured roster files, interpret free-text supervisor notes, and validate schedules quickly enough for coordinators to fix gaps the same day — with every customer's data isolated.
+RosterWeave is designed on AWS to import structured roster files, interpret free-text supervisor notes, and validate schedules quickly enough for coordinators to fix gaps the same day, with every customer's data isolated.
 
 ## Request flow
 
@@ -47,16 +47,16 @@ Exposes secure endpoints for roster, availability and requirement uploads and fo
 
 ## Principles
 
-- **Confirmed inputs only** — Swaps use availability workers have confirmed and rules a coordinator has approved.
-- **Explainable checks** — Each flagged gap lists the rule, the shift and the source note behind it.
-- **Isolated customer data** — Every customer's rosters and decisions are kept separate and encrypted.
+- **Confirmed inputs only**. Swaps use availability workers have confirmed and rules a coordinator has approved.
+- **Explainable checks**. Each flagged gap lists the rule, the shift and the source note behind it.
+- **Isolated customer data**. Every customer's rosters and decisions are kept separate and encrypted.
 
 ## Safeguards
 
-- **Coordinators decide** — RosterWeave suggests. A coordinator approves every rule and every change before a roster is published.
-- **Consent-based availability** — Workers are only suggested for shifts they have confirmed they can work.
-- **No personal-trait ranking** — Swaps are ranked on roles, availability and working-time rules — never on age, gender, health or other personal traits.
-- **Protected worker data** — Role-based access, encryption at rest and a full log of who viewed and changed each roster.
+- **Coordinators decide**. RosterWeave suggests. A coordinator approves every rule and every change before a roster is published.
+- **Consent-based availability**. Workers are only suggested for shifts they have confirmed they can work.
+- **No personal-trait ranking** (Swaps are ranked on roles, availability and working-time rules) never on age, gender, health or other personal traits.
+- **Protected worker data**. Role-based access, encryption at rest and a full log of who viewed and changed each roster.
 
 ## MVP scope
 
